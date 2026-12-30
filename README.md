@@ -1,4 +1,4 @@
-﻿# 深海墨战 · INK TIDE
+# 深海墨战 · INK TIDE
 
 作者：ReAmplus ｜ 聊天群陆陆续续发布的各版本归档（APK / PC HTML）
 
@@ -45,6 +45,20 @@
 | InkTide-3.7.0-Fogport.apk | 6.1 MB |
 | InkTide-3.8.0-Fortress.apk | 6.2 MB |
 | InkTide-3.8.0-Fortress-PC.html | 6.1 MB |
+| InkTide-3.8.1-Fortress.apk | 6.2 MB |
+| InkTide-3.8.1-Fortress-PC.html | 6.1 MB |
+| InkTide-3.8.2-Fortress.apk | 6.2 MB |
+| InkTide-3.8.2-Fortress-PC.html | 6.1 MB |
+| InkTide-3.9.1-Territory.apk | 6.2 MB |
+| InkTide-3.9.1-Territory-PC.html | 6.0 MB |
+| InkTide-3.9.5.apk | 6.5 MB |
+| InkTide-3.9.5-PC.html | 6.4 MB |
+| InkTide-4.2.0-fixed.apk | 3.9 MB |
+| InkTide-4.2.0-PC.html | 3.8 MB |
+| InkTide-4.2.0-Guide.pdf | 5.7 MB |
+| InkTide-4.4.0.apk | 2.4 MB |
+| InkTide-4.4.0-PC.html | 5.0 MB |
+| InkTide-4.4.0-A4-PC.html | 4.2 MB |
 | InkTide-Host (10).apk | 3.5 MB |
 | InkTide-Host (3).apk | 3.4 MB |
 | InkTide-Host (6).apk | 3.5 MB |
